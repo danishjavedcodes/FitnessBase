@@ -2237,6 +2237,8 @@ def test_sheets():
 
 import time
 
+import utils.transport
+import utils.session
 staff_cache = {'data': None, 'timestamp': 0}
 CACHE_DURATION = 60  # seconds
 
